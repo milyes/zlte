@@ -1,0 +1,6 @@
+{
+  "name": "Z-GHOST LTE",
+  "description": "Secure AI Logic Dashboard featuring NETSECUREPRO.CA licensing and GEMIN CORE V7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
